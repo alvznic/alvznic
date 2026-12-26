@@ -37,12 +37,8 @@
 
 ---
 
-### GitHub Stats
+### GitHub Activity
 
 <p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=alvznic&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alvznic&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-</p>
-<p align="left">
-  <img height="150" src="https://streak-stats.demolab.com/?user=alvznic&theme=dark&hide_border=true" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=alvznic&theme=dark&hide_border=true&background=161b22&ring=9cc6ff&fire=167d8d&currStreakLabel=9cc6ff" alt="GitHub Streak" />
 </p>
