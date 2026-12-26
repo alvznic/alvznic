@@ -40,8 +40,8 @@
 ### GitHub Stats
 
 <p align="left">
-  <img height="150" src="https://github-readme-stats.shion.dev/api?username=alvznic&theme=dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.shion.dev/api/top-langs/?username=alvznic&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=alvznic&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alvznic&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
 </p>
 <p align="left">
   <img height="150" src="https://streak-stats.demolab.com/?user=alvznic&theme=dark&hide_border=true" alt="GitHub Streak" />
