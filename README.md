@@ -3,7 +3,7 @@
 **UI/UX Designer & Frontend Developer** focused on intuitive digital experiences and responsive web & mobile interfaces.
 
 - **Portfolio:** [alvznic](https://<YOUR-VERCEL-URL>)
-- **Featured work:** [FitSense](https://fitsense-one.vercel.app/) (AI Fitness Assistant), [Gearhead](https://gearhead-carwash-master-x8auvs.laravel.cloud/) (Carwash Management System), [Safur](https://<YOUR-VERCEL-URL>/projects/safur) (Pet Adoption UI)
+- **Featured work:** [FitSense](https://fitsense-one.vercel.app/) (AI Fitness Assistant), [Gearhead](https://gearhead-carwash-master-x8auvs.laravel.cloud/) (Carwash Management System), [Safur](https://www.figma.com/design/1dCDMzHMGqaFeuMMJqwClF/Safur?node-id=0-1&p=f&t=s4tCkS9xnbnH6Rs7-0) (Pet Adoption UI)
 - **Certifications:** EC-Council Ethical Hacking Essentials (EHE) · AI Career Readiness Training · TOPCIT Level 2 · Java Fundamentals
 - **Status:** Open for UI/UX & Frontend opportunities
 
